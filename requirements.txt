@@ -1,2 +1,2 @@
 inquirer==2.6.3
-zeep==3.4.0
+zeep==5.0.0
